@@ -1,0 +1,27 @@
+{
+  "name": "feishu-bot",
+  "version": "0.1.0",
+  "description": "Feishu bot CLI - configure and send messages via Feishu webhooks",
+  "type": "module",
+  "bin": {
+    "feishu-bot": "./bin/feishu-bot.ts"
+  },
+  "scripts": {
+    "bot": "tsx bin/feishu-bot.ts",
+    "init": "tsx bin/feishu-bot.ts init"
+  },
+  "dependencies": {
+    "commander": "^12.0.0",
+    "dotenv": "^16.4.0",
+    "inquirer": "^9.3.0",
+    "node-fetch": "^3.3.2",
+    "picocolors": "^1.1.0"
+  },
+  "devDependencies": {
+    "@types/inquirer": "^9.0.7",
+    "@types/node": "^20.11.0",
+    "@types/node-fetch": "^2.6.13",
+    "tsx": "^4.7.0",
+    "typescript": "^5.3.0"
+  }
+}
